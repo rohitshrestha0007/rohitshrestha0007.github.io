@@ -323,7 +323,7 @@
     <div class="stats rise" style="--i:6">
       <div class="stat"><b>4th</b><span>Current semester</span></div>
       <div class="stat"><b>6</b><span>Certifications</span></div>
-      <div class="stat"><b>4</b><span>Projects built</span></div>
+      <div class="stat"><b>5</b><span>Projects built</span></div>
       <div class="stat"><b>3.84</b><span>Latest GPA, semester 2</span></div>
     </div>
   </div>
@@ -416,6 +416,20 @@
   <div class="wrap grid">
     <header class="head"><h2>Projects</h2><p>Things I built, with the goal, the work and the tools. Code is on GitHub.</p></header>
     <div class="stack">
+
+      <article class="card proj">
+        <div class="proj-head"><h3>AstroWeb: Phishing and Website Scanner</h3><span class="badge red">Cybersecurity</span></div>
+        <div class="collapse" id="pc5"><div><dl class="proj-body">
+          <div><dt>Goal</dt><dd>Check a link and explain in plain language whether it looks safe, suspicious or dangerous, so the result teaches how phishing works.</dd></div>
+          <div><dt>What I built</dt><dd>A Python and Flask scanner. It reads the URL, compares the domain with real brands to catch look-alike names, safely downloads the page and inspects its HTML. Every check feeds one 0 to 100 risk score with the reasons. Backed by 197 automated tests.</dd></div>
+          <div><dt>Concepts</dt><dd>Phishing and typosquatting detection, SSRF protection, CSRF protection, Content Security Policy, safe database queries.</dd></div>
+        </dl></div></div>
+        <div class="proj-foot">
+          <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">SQLite</span><span class="chip">BeautifulSoup</span><span class="chip">unittest</span></div>
+          <div class="foot-actions"><button class="toggle" type="button" aria-expanded="true" aria-controls="pc5" data-toggle><span>Hide details</span><svg class="ic" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+          <a class="link" href="https://github.com/rohitshrestha0007/ASTROWEB.git" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ic" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </article>
 
       <article class="card proj">
         <div class="proj-head"><h3>PIXELBY Website</h3><span class="badge green"><i></i>Live</span></div>
@@ -706,6 +720,7 @@
         '{ "cert": "Networking Basics", "issuer": "Cisco Networking Academy", "date": "Aug 2025" }'
       ],
       projects: [
+        "AstroWeb                               Python, Flask, SQLite, phishing detection",
         "PIXELBY Website                        Static website, GitHub Pages (live)",
         "Student Result Management System       Java, Java Swing, OOP",
         "Network Simulation & Topology Design    Cisco Packet Tracer, Networking",
