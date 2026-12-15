@@ -190,6 +190,8 @@
   .cert:last-child{ border-bottom:none; }
   .cert:hover{ background:rgba(148,163,255,.04); }
   .cert h3{ font-size:1rem; font-weight:600; letter-spacing:-.01em; }
+  .cert-hl{ background:linear-gradient(140deg,rgba(255,74,94,.16),rgba(77,134,255,.1)); border-color:rgba(255,74,94,.4); }
+  .cert-hl .hl-text{ margin-top:.6rem; color:var(--dim); font-size:.96rem; max-width:62ch; }
   .cert .by{ color:var(--dim); font-size:.88rem; }
   .cert time{ color:var(--dim); font-size:.88rem; white-space:nowrap; }
   .cert .link{ justify-content:flex-end; font-size:.86rem; white-space:nowrap; }
@@ -495,6 +497,13 @@
 <section class="sec alt t-red" id="certifications">
   <div class="wrap grid">
     <header class="head"><h2>Certifications</h2><p>Courses and programs completed, newest first.</p></header>
+    <div class="stack">
+    <div class="feature-card cert-hl">
+      <div class="feature-top"><h3>All my certificates in one place</h3><span class="badge red">Highlight</span></div>
+      <p class="hl-text">All 9 certificates listed below are collected in one public GitHub repository as a single PDF, newest first. Open it to see every certificate without searching for each one.</p>
+      <div class="chips"><span class="chip red">9 certificates</span><span class="chip red">One PDF</span><span class="chip red">Public on GitHub</span></div>
+      <a class="btn btn-solid" href="https://github.com/rohitshrestha0007/ALL-CERTIFICATION-IMG.git" target="_blank" rel="noopener noreferrer">View all certificates on GitHub <svg class="ic" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
     <div class="card certs">
       <div class="cert"><div><h3>Cybersecurity and Ethical Hacking</h3><p class="by">Saarathi Academy</p></div><time>Aug 2026</time><a class="link" href="https://github.com/rohitshrestha0007/Saarathi-Cybersecurity-and-Ethical-Hacking-Certificate" target="_blank" rel="noopener noreferrer">View certificate <svg class="ic" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
       <div class="cert"><div><h3>Introduction to Critical Infrastructure Protection (ICIP)</h3><p class="by">OPSWAT Academy</p></div><time>Jul 2026</time><span class="nolink"></span></div>
@@ -505,6 +514,7 @@
       <div class="cert"><div><h3>Python Essentials 1</h3><p class="by">Cisco Networking Academy</p></div><time>Dec 2025</time><span class="nolink"></span></div>
       <div class="cert"><div><h3>Git Training</h3><p class="by">Training Program</p></div><time>Dec 2025</time><span class="nolink"></span></div>
       <div class="cert"><div><h3>Networking Basics</h3><p class="by">Cisco Networking Academy</p></div><time>Aug 2025</time><span class="nolink"></span></div>
+    </div>
     </div>
   </div>
 </section>
