@@ -212,6 +212,7 @@
   @media (max-width:720px){ .job{ grid-template-columns:1fr; gap:.3rem; } }
   .split{ display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
   .split h3{ margin-bottom:1rem; }
+  .split > .card:only-child{ grid-column:1 / -1; }
   @media (max-width:700px){ .split{ grid-template-columns:1fr; } }
 
   /* contact */
@@ -545,19 +546,13 @@
 
 <section class="sec alt t-red">
   <div class="wrap grid">
-    <header class="head"><h2>Soft skills and interests</h2><p>What I bring beyond the tools.</p></header>
+    <header class="head"><h2>Soft skills</h2><p>What I bring beyond the tools.</p></header>
     <div class="split">
       <div class="card"><h3>Soft skills</h3>
         <div class="chips">
           <span class="chip blue">Communication and presentation</span><span class="chip blue">Leadership and team coordination</span>
           <span class="chip blue">Planning and time management</span><span class="chip blue">Problem solving and logical thinking</span>
           <span class="chip blue">English language proficiency</span><span class="chip blue">Basic cost and resource management</span>
-        </div>
-      </div>
-      <div class="card"><h3>Career interests</h3>
-        <div class="chips">
-          <span class="chip red">Ethical hacking</span><span class="chip red">Cybersecurity</span><span class="chip red">Information security</span>
-          <span class="chip red">Network security</span><span class="chip red">Data science</span>
         </div>
       </div>
     </div>
